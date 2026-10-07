@@ -19,26 +19,24 @@ const { Content } = await render(post);
 
 <BaseLayout>
   <article>
-    {
-      post.data.image && (
-        <figure>
-          <a
-            href={post.data.image.link}
-            target="_blank"
-            rel="noopener noreferrer"
-            aria-label={`${post.data.image.ariaLabel} (opens in new tab)`}
-          >
-            <Image
-              src={post.data.image.url}
-              alt={post.data.image.alt}
-              height={400}
-              layout="constrained"
-            />
-          </a>
-          <figcaption set:html={post.data.image.caption} />
-        </figure>
-      )
-    }
+    {post.data.image && (
+      <figure>
+        <a
+          href={post.data.image.link}
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label={`${post.data.image.ariaLabel} (opens in new tab)`}
+        >
+          <Image
+            src={post.data.image.url}
+            alt={post.data.image.alt}
+            height={400}
+            layout="constrained"
+          />
+        </a>
+        <figcaption set:html={post.data.image.caption} />
+      </figure>
+    )}
     <div class="article-title">
       <h1>{post.data.title}</h1>
       <p>Published {post.data.pubDate.toLocaleDateString()}</p>

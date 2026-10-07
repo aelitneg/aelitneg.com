@@ -27,3 +27,6 @@ pnpm-debug.log*
 
 # cloudflare
 .wrangler/
+
+# obsidian
+.obsidian/

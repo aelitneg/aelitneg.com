@@ -6,19 +6,17 @@ const posts = await getCollection('blog');
 ---
 
 <ul>
-  {
-    posts.map((post) => {
-      const date = new Date(post.data.pubDate);
-      return (
-        <li>
-          <a href={`/blog/${post.id}`}>
-            {date.toLocaleDateString()}&nbsp;-&nbsp;{post.data.title}
-            <ArrowRight class="icon" aria-hidden="true" />
-          </a>
-        </li>
-      );
-    })
-  }
+  {posts.map((post) => {
+    const date = new Date(post.data.pubDate);
+    return (
+      <li>
+        <a href={`/blog/${post.id}`}>
+          {date.toLocaleDateString()}&nbsp;-&nbsp;{post.data.title}
+          <ArrowRight class="icon" aria-hidden="true" />
+        </a>
+      </li>
+    );
+  })}
 </ul>
 <style>
   ul {

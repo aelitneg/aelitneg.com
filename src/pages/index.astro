@@ -22,14 +22,12 @@ const posts = await getCollection('blog');
         </p>
       </div>
     </div>
-    {
-      posts.length > 0 && (
-        <>
-          <h2>blog</h2>
-          <PostList />
-        </>
-      )
-    }
+    {posts.length > 0 && (
+      <>
+        <h2>blog</h2>
+        <PostList />
+      </>
+    )}
   </div>
 </BaseLayout>
 
