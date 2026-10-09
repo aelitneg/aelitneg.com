@@ -1,10 +1,11 @@
 ---
 import Bluesky from '@/assets/icons/bluesky.svg';
-import Codeberg from '@/assets/icons/codeberg.svg';
 import GitHub from '@/assets/icons/github.svg';
 import LinkedIn from '@/assets/icons/linkedin.svg';
+import RSS from '@/assets/icons/rss.svg';
 
 const date = new Date().getFullYear();
+const rssUrl = new URL('rss.xml', Astro.site);
 ---
 
 <footer>
@@ -18,20 +19,20 @@ const date = new Date().getFullYear();
       <GitHub />
     </a>
     <a
-      href="https://codeberg.org/aelitneg"
-      aria-label="aelitneg on Codeberg (opens in new tab)"
-      target="_blank"
-      rel="noopener noreferrer"
-    >
-      <Codeberg />
-    </a>
-    <a
       href="https://bsky.app/profile/aelitneg.bsky.social"
       aria-label="aelitneg on Bluesky (opens in new tab)"
       target="_blank"
       rel="noopener noreferrer"
     >
       <Bluesky />
+    </a>
+    <a
+      href={rssUrl}
+      aria-label="aelitneg.com RSS feed (opens in new tab)"
+      target="_blank"
+      rel="noopener noreferrer"
+    >
+      <RSS />
     </a>
     <a
       href="https://www.linkedin.com/in/aelitneg"
