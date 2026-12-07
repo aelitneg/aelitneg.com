@@ -12,6 +12,10 @@ export default defineConfig({
     process.env.NODE_ENV === 'production'
       ? 'https://aelitneg.com'
       : 'http://localhost:4321',
+  image: {
+    layout: 'constrained',
+    responsiveStyles: true,
+  },
   fonts: [
     {
       provider: fontProviders.local(),

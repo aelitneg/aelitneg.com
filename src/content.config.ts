@@ -11,15 +11,15 @@ const blog = defineCollection({
       image: z
         .object({
           url: image(),
-          ariaLabel: z.string(),
+          ariaLabel: z.string().optional(),
           alt: z.string(),
           caption: z.string(),
-          link: z.url(),
+          link: z.url().optional(),
         })
         .optional(),
       audio: z.object({
         length: z.number().int(),
-      }),
+      }).optional(),
     }),
 });
 
