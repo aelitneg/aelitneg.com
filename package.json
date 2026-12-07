@@ -14,19 +14,19 @@
     "generate-types": "wrangler types"
   },
   "dependencies": {
-    "@astrojs/cloudflare": "^14.3.4",
-    "@astrojs/rss": "^4.0.19",
-    "astro": "^7.3.6",
-    "markdown-it": "^15.0.2",
-    "sanitize-html": "^2.18.0",
-    "wrangler": "^4.148.0"
+    "@astrojs/cloudflare": "14.4.10",
+    "@astrojs/rss": "4.0.20",
+    "astro": "7.4.14",
+    "markdown-it": "^15.0.3",
+    "sanitize-html": "^2.18.2",
+    "wrangler": "^4.171.0"
   },
   "devDependencies": {
     "@prettier/plugin-xml": "^3.4.2",
     "@types/markdown-it": "^14.2.0",
-    "@types/node": "^24.19.1",
+    "@types/node": "^24.19.4",
     "@types/sanitize-html": "^2.16.2",
-    "prettier": "^3.9.9",
-    "prettier-plugin-astro": "^1.1.0"
+    "prettier": "^3.10.2",
+    "prettier-plugin-astro": "^1.1.2"
   }
 }
