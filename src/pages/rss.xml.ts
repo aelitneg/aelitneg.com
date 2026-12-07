@@ -17,11 +17,13 @@ export const GET = (async (context) => {
       title: post.data.title,
       pubDate: post.data.pubDate,
       link: `/blog/${post.id}`,
-      enclosure: {
-        type: 'audio/mp3',
-        url: `/audio/${post.id}.mp3`,
-        length: post.data.audio.length,
-      },
+      ...(post.data.audio && {
+        enclosure: {
+          type: 'audio/mpeg',
+          url: `/audio/${post.id}.mp3`,
+          length: post.data.audio.length,
+        },
+      }),
       content: sanitizeHtml(parser.render(post.body ?? ''), {
         allowedTags: sanitizeHtml.defaults.allowedTags.concat(['img']),
       }),
