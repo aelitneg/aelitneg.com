@@ -8,6 +8,7 @@ image:
   caption: <i>Pale Blue Dot</i>, Voyager 1, 14 Feb 1990.<br>Almost every human thought that has ever occurred has been on that one blue pixel.
   link: https://en.wikipedia.org/wiki/Pale_Blue_Dot
 audio:
+  url: https://static.aelitneg.com/audio/creating-for-humans.mp3
   length: 11966528
 ---
 

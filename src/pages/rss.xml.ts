@@ -20,7 +20,7 @@ export const GET = (async (context) => {
       ...(post.data.audio && {
         enclosure: {
           type: 'audio/mpeg',
-          url: `/audio/${post.id}.mp3`,
+          url: post.data.audio.url,
           length: post.data.audio.length,
         },
       }),

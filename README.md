@@ -2,14 +2,27 @@
 
 ## Deployment
 
-This site is publicly hosted on Cloudflare and deployed automatically on push to `main`.
+_If not publishing blog post skip to step 4._
 
-A manual build and deploy can be done using `astro` and `wrangler`.
-
-```sh
-pnpm astro build
-pnpm wrangler deploy
-```
+1. Upload audio file to R2
+   ```sh
+   pnpm exec wrangler r2 object put static/audio/<filename> \
+   --file <path-to-file> \
+   --content-type audio/mpeg \
+   --cache-control "public, max-age=86400" \
+   --remote
+   ```
+1. Get content-length of uploaded file
+   ```sh
+   curl -sI <url>
+   ```
+1. Set `audio.url` and `audio.length` in frontmatter
+1. Commit and push changes
+1. Run deploy script
+   ```sh
+   # IMPORTANT: must use run
+   pnpm run deploy
+   ```
 
 ## Accessibility
 

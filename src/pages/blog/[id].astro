@@ -41,7 +41,7 @@ const { Content } = await render(post);
       <h1>{post.data.title}</h1>
       <p>Published {post.data.pubDate.toLocaleDateString()}</p>
     </div>
-    <audio controls src={`/audio/${post.id}.mp3`}></audio>
+    {post.data.audio && <audio controls src={post.data.audio.url}></audio>}
     <Content />
   </article>
 </BaseLayout>

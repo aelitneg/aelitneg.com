@@ -19,6 +19,7 @@ const blog = defineCollection({
         .optional(),
       audio: z
         .object({
+          url: z.url(),
           length: z.number().int(),
         })
         .optional(),

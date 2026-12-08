@@ -9,6 +9,7 @@
     "dev": "astro dev",
     "build": "astro build",
     "preview": "astro preview",
+    "deploy": "sh scripts/deploy.sh",
     "astro": "astro",
     "fmt": "prettier --write .",
     "generate-types": "wrangler types"

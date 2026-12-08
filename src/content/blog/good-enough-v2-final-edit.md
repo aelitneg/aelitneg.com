@@ -8,6 +8,7 @@ image:
   caption: It was discovered after it's launch that there was a problem with the mirror on the Hubble Space Telescope. NASA determined the images were not good enough and a repair was needed.
   link: https://en.wikipedia.org/wiki/Hubble_Space_Telescope#Flawed_mirror
 audio:
+  url: https://static.aelitneg.com/audio/good-enough-v2-final-edit.mp3
   length: 17608232
 ---
 
