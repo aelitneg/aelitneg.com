@@ -2,7 +2,9 @@
 import { getCollection } from 'astro:content';
 import ArrowRight from '@/assets/icons/arrow-right.svg';
 
-const posts = await getCollection('blog');
+const posts = (await getCollection('blog')).sort((a, b) =>
+  a.data.pubDate > b.data.pubDate ? -1 : 1,
+);
 ---
 
 <ul>
